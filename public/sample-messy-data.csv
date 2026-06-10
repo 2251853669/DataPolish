@@ -1,0 +1,6 @@
+姓名, 邮箱地址 ,注册日期,收入,是否活跃?,备注,空列
+ 张三 , zhangsan@example.com ,2026/01/02,"1,240.50",yes, N/A,
+李四,lisi@example.com,2026-01-03,800,true, 新客户 ,
+李四,lisi@example.com,2026-01-03,800,true, 新客户 ,
+王五,wangwu@example.com,01/04/2026,null,no,,
+,,,,,,
